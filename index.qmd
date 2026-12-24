@@ -25,7 +25,7 @@ toc: false
         <a href="https://neutrinohit.github.io/">NeutrinoHit</a>
         <a href="https://neutrinohit.github.io/ru/education.html#particles">Карта курса</a>
         <a href="https://t.me/NeutrinoHit">Telegram</a>
-        <a href="https://www.youtube.com/@dmitrynaumov6099/">YouTube</a>
+        <a href="https://www.youtube.com/@NeutrinoHit/">YouTube</a>
       </nav>
       <p class="course-author-note">
         Автор и куратор материалов: Дмитрий Наумов. Краткая информация и другие
